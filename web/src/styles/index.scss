@@ -1,0 +1,122 @@
+// 全局样式
+:root {
+  --primary-color: #f7971e;
+  --primary-light: #ffd200;
+  --success-color: #11998e;
+  --danger-color: #eb3349;
+  --warning-color: #ff9a56;
+  --info-color: #606c88;
+}
+
+// 按钮渐变
+.el-button--primary {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-light) 100%) !important;
+  border: none !important;
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
+.el-button--success {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%) !important;
+  border: none !important;
+}
+
+.el-button--danger {
+  background: linear-gradient(135deg, #eb3349 0%, #f45c43 100%) !important;
+  border: none !important;
+}
+
+// 表格操作按钮样式 - 小按钮带背景
+.el-table {
+  .cell {
+    white-space: nowrap !important;
+    .el-button + .el-button {
+      margin-left: 6px !important;
+    }
+  }
+  .el-button.is-link {
+    padding: 4px 10px !important;
+    font-size: 12px !important;
+    border-radius: 4px !important;
+    color: #fff !important;
+  }
+  .el-button--primary.is-link {
+    background: #409eff !important;
+    &:hover { background: #66b1ff !important; }
+  }
+  .el-button--success.is-link {
+    background: #67c23a !important;
+    &:hover { background: #85ce61 !important; }
+  }
+  .el-button--danger.is-link {
+    background: #f56c6c !important;
+    &:hover { background: #f78989 !important; }
+  }
+  .el-button--warning.is-link {
+    background: #e6a23c !important;
+    &:hover { background: #ebb563 !important; }
+  }
+  .el-button--info.is-link {
+    background: #909399 !important;
+    &:hover { background: #a6a9ad !important; }
+  }
+}
+
+// 卡片样式
+.el-card {
+  border: none !important;
+  border-radius: 12px !important;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08) !important;
+}
+
+// 表格样式
+.el-table th {
+  background: #fafafa !important;
+}
+
+// 对话框样式
+.el-dialog {
+  border-radius: 16px !important;
+}
+
+.el-dialog__header {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-light) 100%) !important;
+  margin-right: 0 !important;
+  padding: 16px 20px !important;
+  border-radius: 16px 16px 0 0 !important;
+}
+
+.el-dialog__title {
+  color: #fff !important;
+}
+
+.el-dialog__headerbtn .el-dialog__close {
+  color: #fff !important;
+}
+
+// 分页样式
+.el-pagination .el-pager li.is-active {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-light) 100%) !important;
+  color: #fff !important;
+}
+
+// 输入框聚焦
+.el-input__wrapper:focus-within {
+  box-shadow: 0 0 0 1px var(--primary-color) !important;
+}
+
+// 滚动条
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-light) 100%);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
