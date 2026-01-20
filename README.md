@@ -248,9 +248,9 @@ npm run dev
 
 ## 👥 作者
 
-- **开发者**: [Your Name]
-- **邮箱**: [your.email@example.com]
-- **项目链接**: [https://github.com/yourusername/club-management-system]
+- **开发者**: ChrisQuella
+- **邮箱**: [17616160861@163.com]
+- **项目链接**: [https://chrisquella.github.io/Club-Management-System/]
 
 ## 🙏 致谢
 
